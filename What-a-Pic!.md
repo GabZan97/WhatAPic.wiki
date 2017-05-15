@@ -1,0 +1,1 @@
+Welcome to the wiki page of my application, which connects to your instagram's account and shows you all your beautiful photos! Hey there look, what a pic!
